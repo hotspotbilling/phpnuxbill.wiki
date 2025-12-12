@@ -5,7 +5,7 @@ Most current web servers with PHP & MySQL installed will be capable of running P
 Minimum Requirements
 
 - Linux or Windows OS
-- PHP Version 7.4 or above
+- PHP Version 8.2 or above
 - Both PDO & MySQLi Support
 - GD2 Image Library
 - CURL support
